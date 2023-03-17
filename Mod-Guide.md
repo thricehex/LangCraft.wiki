@@ -43,41 +43,39 @@ Create the region with the specified name – please structure plot names as "pl
 
  
 
-/region create regionname 
+`/region create regionname `
 
  
 
 Please run the following commands with the assigned name of the region created and the player's username, respectively. This allows a user to manage and protect their property and overrides the policies of the region it is located within: 
 
  
+``/region setpriority 50 regionname ``
 
-/region setpriority 50 regionname 
+``/region addowner regioname playername ``
 
-/region addowner regioname playername 
+``/region flag regionname passthrough deny ``
 
-/region flag regionname passthrough deny 
+``/region flag regionname pvp deny ``
 
-/region flag regionname pvp deny 
+``/region flag regionname use deny ``
 
-/region flag regionname use deny 
+``/region flag regionname chest-access deny ``
 
-/region flag regionname chest-access deny 
-
- 
 
 #### Example, guarding a plot for a player name kauffman: 
 
-/region create kauffman-1 
+`/region create kauffman-1 `
 
-/region setpriority 50 kauffman-1 
+`/region setpriority 50 kauffman-1 `
 
-/region addowner kauffman-1 kauffman 
+`/region addowner kauffman-1 kauffman `
 
-/region flag kauffman-1 pvp deny 
+`/region flag kauffman-1 pvp deny `
 
-/region flag kauffman-1 use deny 
+`/region flag kauffman-1 use deny `
 
-/region flag kauffman-1 chest-access deny 
+`/region flag kauffman-1 chest-access deny `
 
  
 
@@ -90,17 +88,17 @@ Please run the following commands with the assigned name of the region created a
 Mod's will need to be available to configure a home region for a new player. 
  
 
-/lp user playername permission set group.regionname 
+`/lp user playername permission set group.regionname `
 
-/region addmember regionname playername 
+`/region addmember regionname playername `
 
  
 
 #### Example, setting home region for player named kauffman to the murica region: 
 
-/lp user kauffman permission set group.murica 
+`/lp user kauffman permission set group.murica `
 
-/region addmember usa kauffman 
+`/region addmember usa kauffman `
 
  
 
@@ -119,11 +117,11 @@ Mod's will need to be available to configure a home region for a new player.
 Mods must protect land for players and make sure that factions do not claim over a user's protected plot in their home region. 
 
 
-/f bypass 
+`/f bypass `
 
-/f unclaim radius factionname 
+`/f unclaim radius factionname `
 
-/f unclaim 2 testfaction 
+`/f unclaim 2 testfaction `
 
  
 
@@ -131,9 +129,9 @@ Mods must protect land for players and make sure that factions do not claim over
 
  
 
-/lp user playername permission unset group.default 
+`/lp user playername permission unset group.default `
 
-/lp user playername permission set group.ruler 
+`/lp user playername permission set group.ruler `
 
  
 
@@ -141,9 +139,9 @@ Mods must protect land for players and make sure that factions do not claim over
 
  
 
-/lp user playername permission unset group.ruler 
+`/lp user playername permission unset group.ruler `
 
-/lp user playername permission set group.default 
+`/lp user playername permission set group.default `
 
  
 
@@ -151,15 +149,15 @@ Mods must protect land for players and make sure that factions do not claim over
 
  
 
-/lp user playername permission unset group.default 
+`/lp user playername permission unset group.default `
 
-/lp user playername permission set group.crafter 
+`/lp user playername permission set group.crafter `
 
  
 
-/lp user playername permission unset group.crafter 
+`/lp user playername permission unset group.crafter `
 
-/lp user playername permission set group.default 
+`/lp user playername permission set group.default `
 
  
 
@@ -170,12 +168,12 @@ Mods must protect land for players and make sure that factions do not claim over
 ### Setting Gamemode: 
 
 
-/gamemode type playername 
+`/gamemode type playername `
 
 
 Example: 
 
-/gamemode survival kauffman 
+`/gamemode survival kauffman `
 
 
 
@@ -185,9 +183,9 @@ Example:
 
 ### Setting time to day and clearing weather: 
 
-/time set 0 
+`/time set 0 `
 
-/weather clear 
+`/weather clear `
 
 
 
@@ -199,7 +197,7 @@ Example:
 
 Turn on the inspector to right & left click blocks to get information about them and their placement history. 
 
-/co inspect 
+`/co inspect `
 
 
 
