@@ -6,6 +6,10 @@ Website/Server Address: langcraft.net
 
 Web Map: http://langcraft.net:8123/?worldname=earth-osm-1500&mapname=flat&zoom=0&x=216&y=64&z=-552
 
+
+***
+
+
 ### Overview:
 
 The world map is a 1:1500 scale rendering of the Earth which has been sectioned off into regions that define particular countries and/or real world regions.
@@ -17,6 +21,10 @@ The server is open to both Bedrock and Java players and is currently running ver
 The server has support for proximity voice chat. However, in order to use this feature, you will need a modded Java client.
 
 The server will NOT currently be running in offline mode due to security risks meaning cracked clients cannot join.
+
+
+***
+
 
 ### Guidelines & Rules:
 
@@ -39,13 +47,25 @@ The server will NOT currently be running in offline mode due to security risks m
 - Please do not attempt to leave the world boundaries set on the map.
 - Do not claim over WorldGuard protected areas such as cities and home plots. The claims will be removed and your faction penalized.
 
+
+***
+
+
 ### Possible Home Regions:
 
 Arabia / Brazil / Central Asia / Centroamerica / DPRK / East-Europe / Maghreb / North Asia / Oceania / Russia / Scandinavia / South Asia / Southeast Asia / Southern Africa / Sudamerica / West Europe / North America
 
+
+***
+
+
 ### Plugins currently installed:
 
 SaberFactions/SimpleVoiceChat/Groupchat/ImageOnMap/SmoothTimber/Dynmap/MoneyForMobs/SignShops/EssentialsX(+ Chat & Discord)/GamemodeInventory/LuckPerms/WorldGuard/WorldEdit/CoreProtect
+
+
+***
+
 
 ### Potential Future Additions:
 
@@ -53,9 +73,17 @@ SaberFactions/SimpleVoiceChat/Groupchat/ImageOnMap/SmoothTimber/Dynmap/MoneyForM
 - Adding resource deposits specific to certain geographic regions as reflected IRL
 - More major cities (need builder volunteers)
 
+
+***
+
+
 ### Installing SimpleVoiceChat on your client:
 
 In order to use proximity voice chat on the server, you must install the SimpleVoiceChat mod on your client. This is currently only available for Java players.
+
+
+***
+
 
 Download and run this installer for Fabric mod loader:
 
@@ -64,6 +92,9 @@ https://fabricmc.net/use/installer/
 Download the Simple Voice Chat mod and add jar to your mods folder:
 
 https://www.curseforge.com/minecraft/mc-mods/simple-voice-chat/files/all?filter-status=1&filter-game-version=2020709689%3A7499
+
+
+***
 
 
 ### Roles:
