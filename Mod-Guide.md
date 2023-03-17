@@ -35,7 +35,7 @@ Run the following commands to expand the selected plot to include all ground bel
 
  
 
-//expand 255 up, //expand 255 down 
+`//expand 255 up, //expand 255 down `
 
  
 
@@ -81,7 +81,7 @@ Please run the following commands with the assigned name of the region created a
 
  
 
-  
+***
 
   
 
@@ -109,6 +109,8 @@ Mod's will need to be available to configure a home region for a new player.
  arabia, brazil, centralasia, centroamerica, dprk, easteurope, maghreb, northasia, oceania, russia, scandinavia, southasia, southeastasia, southernafrica, sudamerica, westeurope, murica . 
 
  
+
+***
 
  
 
@@ -145,7 +147,7 @@ Mods must protect land for players and make sure that factions do not claim over
 
  
 
-### Setting/removing build rights follows a similar process: 
+#### Setting/removing build rights follows a similar process: 
 
  
 
@@ -161,6 +163,10 @@ Mods must protect land for players and make sure that factions do not claim over
 
  
 
+***
+
+
+
 ### Setting Gamemode: 
 
 
@@ -172,11 +178,20 @@ Example:
 /gamemode survival kauffman 
 
 
+
+***
+
+
+
 ### Setting time to day and clearing weather: 
 
 /time set 0 
 
 /weather clear 
+
+
+
+***
 
 
 ### CoreProtect: 
@@ -185,6 +200,10 @@ Example:
 Turn on the inspector to right & left click blocks to get information about them and their placement history. 
 
 /co inspect 
+
+
+
+***
 
  
 
