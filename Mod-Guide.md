@@ -54,7 +54,7 @@ Please run the following commands with the assigned name of the region created a
 
 ``/region addowner regioname playername ``
 
-``/region flag regionname passthrough deny ``
+``/region flag regionname passthrough -g nonmembers deny ``
 
 ``/region flag regionname pvp -g nonmembers deny ``
 
@@ -70,11 +70,11 @@ Please run the following commands with the assigned name of the region created a
 
 `/region addowner kauffman-1 kauffman `
 
-`/region flag kauffman-1 pvp deny `
+``/region flag kauffman-1 passthrough -g nonmembers deny ``
 
-`/region flag kauffman-1 use deny `
+``/region flag kauffman-1 pvp -g nonmembers deny ``
 
-`/region flag kauffman-1 chest-access deny `
+``/region flag kauffman-1 chest-access -g nonmembers deny ``
 
  
 
