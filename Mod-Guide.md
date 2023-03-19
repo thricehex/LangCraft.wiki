@@ -56,11 +56,10 @@ Please run the following commands with the assigned name of the region created a
 
 ``/region flag regionname passthrough deny ``
 
-``/region flag regionname pvp deny ``
+``/region flag regionname pvp -g nonmembers deny ``
 
-``/region flag regionname use deny ``
+``/region flag regionname chest-access -g nonmembers deny ``
 
-``/region flag regionname chest-access deny ``
 
 
 #### Example, guarding a plot for a player name kauffman: 
