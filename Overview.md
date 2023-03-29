@@ -46,7 +46,7 @@ The server will NOT currently be running in offline mode due to security risks m
 - No racist or otherwise offensive language. Violators may be jailed and/or banned by any mod.
 - Please do not attempt to leave the world boundaries set on the map.
 - Do not claim over WorldGuard protected areas such as cities and home plots. The claims will be removed and your faction penalized.
-
+- Cheating of any kind is prohibited including but not limited to auto-clicking and x-ray.
 
 ***
 
